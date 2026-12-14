@@ -8,4 +8,4 @@ Byte-golfed Python BFS for ASCII grid mazes: rows joined with `#` walls
 into one padded string, frontier-set expansion by +-1/+-width offsets.
 Reads the `.in` file in `/input/`, writes shortest S-to-E step counts
 (or -1) to the matching `.out` in `/output/`. Verified on the sample
-and 202 random mazes against a reference BFS.
+and 202 random mazes against a reference BFS (sample: 5, -1).
